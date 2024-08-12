@@ -8,3 +8,32 @@ Desigualdade Social e Econômica: A  inconstância econômica e   sociável  pod
 Desconfiança e Relações Comunitárias: Nas comunidades, a culpa de  segurança entre os moradores e as forças de garantia pode azedar a  contribuição e  compromissar a  eficiência das estratégias de garantia pública. A  efetuação de políticas de garantia pode   topar obstáculos decorrentes dos conflitos e tensões existentes entre cidadãos e autoridades.
 Tecnologia e Novos Desafios: Com o  crescimento tecnológico, surgem novas demandas,  quão a precaução de crimes cibernéticos e a  seguimento por soluções eficazes para combatê-los.
 Geralmente é essencial  eleger uma abordada integrada para adiantar esses problemas, a qual envolve melhorias nas políticas públicas, o   intensificação  das instituições de garantia e justiça, programas sociais e econômicos promovidos e  contribuição entre governos, comunhão e  setor privado.
+
+Solução dos problemas:Apoio e educação:
+
+Educação e participação comunitária: Investir em programas de educação e participação para reduzir a criminalidade e criar oportunidades económicas.
+Programas de Prevenção do Crime: Organizar programas comunitários que envolvam os jovens em trabalho produtivo e forneçam apoio emocional e social.
+Educação policial:
+
+Formação e educação: Melhorar a formação e as competências da polícia para melhorar o seu trabalho.
+Condições de trabalho: Estabelecer condições justas de trabalho e salários justos para os policiais.
+Tecnologia e Inovação:
+
+Uso de tecnologia: Uso de câmeras de segurança, sistemas de vigilância e análise de dados para prevenir e investigar crimes.
+Integração de Sistemas: Melhorar a comunicação e coordenação entre diferentes agências de segurança para uma melhor resposta.
+Reforma do sistema judicial:
+
+Sistema judicial: Fazer com que o sistema judicial funcione de forma eficiente e justa, para resolver casos rapidamente e evitar punições.
+Reabilitação: Foco na reabilitação e reabilitação de ex-reclusos para reduzir a reincidência.
+Apoio comunitário:
+
+Participação comunitária: Incentivar os cidadãos a participarem na segurança pública e promover a cooperação e a confiança entre as comunidades e as autoridades.
+Apoio jurídico: Fornecer apoio e protecção às vítimas de crimes, para que possam denunciar sem receio de serem processadas.
+Política e Lei:
+
+Revisão da Lei: Rever e alterar leis e políticas relacionadas com a segurança pública para garantir a sua eficácia. Investimento
+: Alocar os recursos certos para as áreas mais perigosas e garantir a quantidade certa de dinheiro.
+Anticorrupção:
+
+Medidas anticorrupção: Desenvolver e implementar medidas para combater a corrupção nas forças de segurança e no sistema de justiça.
+Cada cidade deve adaptar estes planos às suas necessidades e promover a cooperação entre os diferentes setores da sociedade para criar um lugar seguro e bonito.
