@@ -20,7 +20,8 @@ Programas de Prevenção do Crime: Organizar programas comunitários que envolva
 Uso de tecnologia: Uso de câmeras de segurança, sistemas de vigilância e análise de dados para prevenir e investigar crimes.
 Integração de Sistemas: Melhorar a comunicação e coordenação entre diferentes agências de segurança para uma melhor resposta.
 
-|ID| DESCRIÇÃO |
-| ------------- | ------------- |
-|IG | cadastro de usuario  |
-| 007 | email, senha |
+| id  |descrição | entrada | saída | pré-condições  |
+| ------------- | ------------- | ------------- | ------------- |-------------|
+|FR-01  | Cadastro de usuário | nome,email,senha,capcha | conta de usuário criada  |o sistema devera estar online  |
+
+
