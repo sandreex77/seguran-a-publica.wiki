@@ -23,5 +23,14 @@ Integração de Sistemas: Melhorar a comunicação e coordenação entre diferen
 | id  |descrição | entrada | saída | pré-condições  |
 | ------------- | ------------- | ------------- | ------------- |-------------|
 |FR-01  | Cadastro de usuário | nome,email,senha,capcha | conta de usuário criada  |o sistema devera estar online  |
+|FR-02  | Relatórios de ocorrência| consulta de estatística | busca de delegacia  | acesso a noticia |
+| ------------- | ------------- | ------------- | ------------- |-------------|
+
+** Não funcionais** 
+
+| Tipo  | Descrição  |
+| ------------- | ------------- |
+| segurança  | autentificação de dois fatores  | disponibilidade  | desempenho   |
+|  escalabilidade | usabilidade  | privacidade  || usabilidade  || usabilidade  |
 
 
