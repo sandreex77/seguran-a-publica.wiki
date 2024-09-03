@@ -26,7 +26,7 @@ Integração de Sistemas: Melhorar a comunicação e coordenação entre diferen
 |FR-02  | Relatórios de ocorrência| consulta de estatística | busca de delegacia  | acesso a noticia |
 
 
-** Não funcionais** 
+**Não funcionais **
 
 | Tipo  | Descrição  |
 | ------------- | ------------- |
