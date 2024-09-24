@@ -34,5 +34,14 @@ Integração de Sistemas: Melhorar a comunicação e coordenação entre diferen
 |  escalabilidade | suportar novos crescimento |
 | usabilidade  | uso da interface |
 
+Perguntas Importantes:
+
+1-Qual o nome da empresa?
+R: FortGuard
+2-Qual o segmento da empresa?
+R: Ajudar pessoas que foram roubadas
+3-Qual o público-alvo da empresa?
+R: Pessoas que precisam de ajuda com 
+
 
 
