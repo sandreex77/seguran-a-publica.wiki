@@ -47,16 +47,22 @@ R: Pessoas que precisam de ajuda com algum caso de roubo ou desentendimento na r
 
 4- O projeto se refere a (1) site, (2) sistema ou (3) aplicativo? Ou todos?
 R: Todos
+
 5- A empresa possui Marca ou Manual de Identidade Visual?
 R: Não
+
 6- Qual o objetivo do projeto?
 R: É exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio.
+
 7- Quais são os 3 principais concorrentes da empresa?
 R: Polícia militar e polícia civil.
+
 8- Quais são as 3 referências de sites modelo?
 R: Gov.br, segurança.mg.gov e forumseguranca.org.br
+
 9- Qual o prazo de lançamento do produto?
 R: Em breve
+
 10- Vamos fazer um contrato, ok?
 R: Ok
 
